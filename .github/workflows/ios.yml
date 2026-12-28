@@ -1,0 +1,20 @@
+name: iOS build
+on:
+  push:
+    branches: [main]
+    paths: ['ios/**', '.github/workflows/ios.yml']
+  pull_request:
+    paths: ['ios/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build without signing
+        run: >
+          xcodebuild -project ios/Kaash.xcodeproj -scheme Kaash -configuration Debug
+          -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.example.kaash.refresh</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/python3</string>
+		<string>/Users/YOU/Library/Application Support/KaashRefresh/refresh.py</string>
+	</array>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>KAASH_BUNDLE_ID</key>
+		<string>com.example.kaash</string>
+	</dict>
+	<key>StartInterval</key>
+	<integer>7200</integer>
+	<key>StandardOutPath</key>
+	<string>/Users/YOU/Library/Application Support/KaashRefresh/refresh.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/YOU/Library/Application Support/KaashRefresh/refresh.log</string>
+</dict>
+</plist>

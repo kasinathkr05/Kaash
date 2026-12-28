@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.mobileprovision
+*.p12
+*.cer
+
+# Signing settings of this Mac and phone
+ios/Config/Local.xcconfig
+state.json
+
+# Personal money data and backups
+kaash.json
+kaash-*.json
+kaash-*.csv

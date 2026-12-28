@@ -1,0 +1,6 @@
+{
+ "phone": "DEVICE-IDENTIFIER-FROM-xcrun-devicectl-list-devices",
+ "team": "YOUR_TEAM_ID",
+ "app_id": "YOUR_TEAM_ID.com.example.kaash",
+ "ends": "2026-01-01T00:00:00"
+}
