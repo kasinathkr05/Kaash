@@ -71,6 +71,11 @@ Everything is one JSON object. Months are separate documents, and entries are ke
     "items": {
       "m202612-abc": { "k": "out", "amt": 180, "c": "food", "n": "Lunch", "d": "2026-12-18", "at": 2 }
     }
+  },
+  "f202612": {
+    "items": {
+      "f202612-xyz": { "k": "fr", "amt": 2500, "w": "Poster design", "n": "Bakery", "d": "2026-12-14", "at": 3 }
+    }
   }
 }
 ```
@@ -81,10 +86,11 @@ Everything is one JSON object. Months are separate documents, and entries are ke
 | `open` | Bank balance before the first entry |
 | `boxes` | Ticked savings boxes. `b17` is the 17th box, ₹340 |
 | `paid` | The entry that paid each bill in a month |
-| `k` | `in` for income, `out` for an expense |
+| `k` | `in` for income, `out` for an expense, `fr` for freelance work |
+| `w`, `due` | Type of freelance work as typed, and `1` while it is not paid yet |
 | `null` in place of an item | Removed |
 
-The balance is `open` plus income minus expenses. The savings total is `start` plus the ticked boxes. The two never affect each other.
+The balance is `open` plus income minus expenses. The savings total is `start` plus the ticked boxes. Freelance income is the paid work in the `fYYYYMM` documents. The three never affect each other.
 
 ## Build
 

@@ -11,7 +11,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const out = path.join(here, '../dist/test-output');
 fs.mkdirSync(out, { recursive: true });
 
-const ALL = ['sms', 'plan', 'test A', 'test B', 'test C', 'iostest', 'smsapp', 'cross', 'week', 'swipe', 'tap', 'leg dark', 'leg light', 'same', 'theme'];
+const ALL = ['sms', 'plan', 'test A', 'test B', 'test C', 'iostest', 'smsapp', 'cross', 'week', 'free dark', 'free light', 'swipe', 'tap', 'leg dark', 'leg light', 'same', 'theme'];
 const wanted = process.argv.slice(2);
 const runs = wanted.length ? ALL.filter(t => wanted.includes(t.split(' ')[0])) : ALL;
 const unknown = wanted.filter(w => !ALL.some(t => t.split(' ')[0] === w));

@@ -53,6 +53,12 @@
 - Checkpoints that show how little is left until the next one
 - Kept fully apart from the bank balance
 
+**Freelance income**
+- What each month brought in, compared with the month before, and the year so far
+- Any type of work you type, offered again the next time, with a total for each type
+- Work that is not paid yet, marked as paid in one tap
+- Kept apart from the bank balance, so nothing is counted twice
+
 **On the iPhone**
 - Face ID lock, with the iPhone passcode as a fallback
 - Adds payments from bank SMS through an automation in the Shortcuts app
@@ -61,10 +67,10 @@
 
 ## Screenshots
 
-| Home | Savings | Monthly | Add an entry |
-|:---:|:---:|:---:|:---:|
-| ![Home, dark](docs/images/home-dark.png) | ![Savings, dark](docs/images/savings-dark.png) | ![Monthly, dark](docs/images/monthly-dark.png) | ![Add, dark](docs/images/add-dark.png) |
-| ![Home, light](docs/images/home-light.png) | ![Savings, light](docs/images/savings-light.png) | ![Monthly, light](docs/images/monthly-light.png) | ![Add, light](docs/images/add-light.png) |
+| Home | Savings | Monthly | Freelance | Add an entry |
+|:---:|:---:|:---:|:---:|:---:|
+| ![Home, dark](docs/images/home-dark.png) | ![Savings, dark](docs/images/savings-dark.png) | ![Monthly, dark](docs/images/monthly-dark.png) | ![Freelance, dark](docs/images/freelance-dark.png) | ![Add, dark](docs/images/add-dark.png) |
+| ![Home, light](docs/images/home-light.png) | ![Savings, light](docs/images/savings-light.png) | ![Monthly, light](docs/images/monthly-light.png) | ![Freelance, light](docs/images/freelance-light.png) | ![Add, light](docs/images/add-light.png) |
 
 ## How it works
 
@@ -83,6 +89,8 @@ flowchart TD
     home --> monthly[Monthly<br/>charts, budget, categories]
     home --> savings[Savings<br/>tick a box]
     savings --> save
+    home --> free[Freelance<br/>income by month and type]
+    free --> save
 
     sms[Bank SMS arrives] --> shortcut[Shortcuts automation]
     shortcut --> inbox[(Waits on the phone)]
@@ -176,7 +184,7 @@ npm test                          # everything, about a minute
 npm test -- sms week              # only some
 ```
 
-The tests open the built page in Chromium with a stand-in for the Swift side. They cover amounts and saving, backup and restore, the SMS reader, notifications, touch gestures, text contrast, and that both themes share one layout. Face ID, real haptics and the Shortcuts action need a real iPhone.
+The tests open the built page in Chromium with a stand-in for the Swift side. They cover amounts and saving, backup and restore, the SMS reader, notifications, touch gestures, freelance income, text contrast, and that both themes share one layout. Face ID, real haptics and the Shortcuts action need a real iPhone.
 
 ## Privacy
 
