@@ -11,8 +11,8 @@ const out = path.join(path.dirname(fileURLToPath(import.meta.url)), '../docs/ima
 const entry = (id, k, amt, c, d, n = '') => [id, { k, amt, c, n, d, at: Number(d.slice(8)) * 100 + Number(id.split('-')[1]) }];
 const month = (key, rows) => ({ items: Object.fromEntries(rows.map(([k, amt, c, day, n], i) =>
   entry(`m${key}-${i}`, k, amt, c, `${key.slice(0, 4)}-${key.slice(4)}-${String(day).padStart(2, '0')}`, n))) });
-const work = (key, rows) => ({ items: Object.fromEntries(rows.map(([amt, w, day, n, due], i) =>
-  [`f${key}-${i}`, { k: 'fr', amt, w, n, d: `${key.slice(0, 4)}-${key.slice(4)}-${String(day).padStart(2, '0')}`, at: i, ...(due && { due }) }])) });
+const work = (key, rows) => ({ items: Object.fromEntries(rows.map(([amt, w, day, n, due, by, x], i) =>
+  [`f${key}-${i}`, { k: 'fr', amt, w, n, d: `${key.slice(0, 4)}-${key.slice(4)}-${String(day).padStart(2, '0')}`, at: i, ...(due && { due }), ...(by && { st: 'todo', by, x }) }])) });
 const daily = [180, 1250, 640, 90, 420, 75, 899, 210, 320, 1100, 60, 540], kinds = ['food', 'fuel', 'grocery', 'travel', 'food', 'food', 'shop', 'health', 'fun', 'grocery', 'travel', 'food'];
 const spread = (n, scale) => Array.from({ length: n }, (_, i) => ['out', Math.round(daily[i % 12] * scale / 5) * 5, kinds[i % 12], 1 + (i * 5) % 28]);
 
@@ -29,7 +29,8 @@ const docs = {
     ['out', 780, 'grocery', 7], ['out', 5500, 'rent', 5], ['out', 150, 'food', 4], ['out', 299, 'recharge', 3], ['out', 90, 'travel', 2]
   ]),
   f202612: work('202612', [
-    [4500, 'Video editing', 17, 'Wedding film'], [2500, 'Poster design', 14, 'Bakery'], [3500, 'Logo design', 10, 'Studio'], [1500, 'Poster design', 5, 'School fest'], [3000, 'Video editing', 16, 'Travel reel', 1]
+    [4500, 'Video editing', 17, 'Wedding film'], [2500, 'Poster design', 14, 'Bakery'], [3500, 'Logo design', 10, 'Studio'], [1500, 'Poster design', 5, 'School fest'], [3000, 'Video editing', 16, 'Travel reel', 1],
+    [2500, 'Poster design', 12, 'Bakery', 0, '2026-12-19', 'A3, 2 designs'], [6000, 'Video editing', 13, 'Studio', 0, '2026-12-22', 'Wedding, 8 minutes'], [0, 'Logo design', 15, 'School fest', 0, '2027-01-04']
   ]),
   f202611: work('202611', [[4000, 'Video editing', 12, ''], [2000, 'Poster design', 20, '']]),
   m202611: month('202611', [['in', 28000, 'salary', 1], ['out', 5500, 'rent', 5], ...spread(16, 1)]),
@@ -58,7 +59,8 @@ for (const theme of ['dark', 'light']) {
   await shot('home');
   await tap('nav [data-go=savings]'); await shot('savings');
   await tap('nav [data-go=activity]'); await shot('monthly');
-  await tap('nav [data-go=freelance]'); await shot('freelance');
+  await tap('nav [data-go=freelance]'); await shot('work');
+  await tap('#f-seg [data-v=income]'); await shot('freelance');
   await tap('nav [data-go=home]'); await page.waitForTimeout(300);
   await tap('#b-exp');
   for (const key of '450') { await page.click(`[data-k="${key}"]`); await page.waitForTimeout(80); }

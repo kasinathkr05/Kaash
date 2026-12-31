@@ -17,3 +17,6 @@ eq('guesses',['Lunch','Sree Krishna Bakery','KSEB','Milma Booth','Auto','Uber','
 const m='Sent Rs.250.00 From HDFC Bank A/C *1234 To RAJU STORES On 23/12/26 Ref 635712345678';
 eq('learned choice wins',[r.kaashSms(m,{}).label,r.kaashSms(m,{main:{learn:{'out:raju stores':'fun'}}}).label],['Groceries','Fun']);
 eq('bank words do not mislead',r.guessCat('out','','auto debit of rs 200, fuel surcharge waived'),'');
+{const f=(st,w,n,by,amt)=>({k:'fr',st,w,n,by,amt,d:'2026-12-20',at:1}),d={main:{mute:{week:1}},f202612:{items:{a:f('todo','Poster design','Anu Bakery','2026-12-25',2500),b:f('todo','Logo','','2026-12-28',0),c:f('todo','Video editing','Rahul','2026-12-28',9),d:f(null,'Old','','2026-12-29',5),e:f('todo','Late','','2026-12-20',5),z:null}}},l=q=>r.kaashPlan(q,[],wed).later.map(x=>[x.title,x.body,new Date(x.at).toString().slice(4,21),x.open]);
+eq('work to deliver',l(d),[['Poster design is to be delivered tomorrow','For Anu Bakery, ₹2,500','Dec 24 2026 10:00','freelance'],['2 jobs to deliver tomorrow','Logo, Video editing for Rahul.','Dec 27 2026 10:00','freelance']]);
+eq('work muted',l({...d,main:{mute:{week:1,work:1}}}),[])}

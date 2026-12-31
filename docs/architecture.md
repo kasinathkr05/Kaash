@@ -87,7 +87,9 @@ Everything is one JSON object. Months are separate documents, and entries are ke
 | `boxes` | Ticked savings boxes. `b17` is the 17th box, ₹340 |
 | `paid` | The entry that paid each bill in a month |
 | `k` | `in` for income, `out` for an expense, `fr` for freelance work |
-| `w`, `due` | Type of freelance work as typed, and `1` while it is not paid yet |
+| `w`, `n`, `x` | Type of freelance work, client and details, as typed |
+| `st`, `by` | `todo` while the work is still to be delivered, and the day to deliver it |
+| `due` | `1` while delivered work is not paid yet |
 | `null` in place of an item | Removed |
 
 The balance is `open` plus income minus expenses. The savings total is `start` plus the ticked boxes. Freelance income is the paid work in the `fYYYYMM` documents. The three never affect each other.

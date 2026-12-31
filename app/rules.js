@@ -107,6 +107,11 @@ function kaashPlan(docs,waiting,ms){
    const tid=((main.paid||{})[k]||{})[id],alive=tid&&ids.has(tid)&&(docs[tid.split('-')[0]].items||{})[tid];if(alive)continue;
    const due=k+'-'+String(Math.min(+b.day||1,new Date(f.getFullYear(),f.getMonth()+1,0).getDate())).padStart(2,'0'),eve=at(plusDays(due,-1),10),when=eve>ms?eve:at(due,9);
    if(when>ms)later.push({id:'plan-bill-'+id+'-'+k,at:when,open:'home',title:`${b.n} is due ${when===eve?'tomorrow':'today'}`,body:`${rs(b.amt)}. After paying it, tap Pay in Kaash.`})}}
+ /* freelance work: one reminder for each delivery day */
+ if(!mute.work){const by={};for(const k in docs)if(/^f\d{6}$/.test(k))for(const id in docs[k].items||{}){const t=docs[k].items[id];if(t&&t.st&&t.by)(by[t.by]||(by[t.by]=[])).push(t)}
+  for(const d in by){const eve=at(plusDays(d,-1),10),when=eve>ms?eve:at(d,9),l=by[d],t=l[0],name=x=>x.w||'Freelance work',day=when===eve?'tomorrow':'today';if(when<=ms)continue;
+   later.push({id:'plan-work-'+d,at:when,open:'freelance',title:l.length>1?`${l.length} jobs to deliver ${day}`:`${name(t)} is to be delivered ${day}`,
+    body:l.length>1?l.slice(0,4).map(x=>name(x)+(x.n?` for ${x.n}`:'')).join(', ')+'.':[t.n&&`For ${t.n}`,t.amt>0&&rs(t.amt)].filter(Boolean).join(', ')||'Open Kaash to see the details.'})}}
  if(!mute.budget){const out=rows.filter(r=>r.k==='out'&&r.d.startsWith(month)),left=new Date(now.getFullYear(),now.getMonth()+1,0).getDate()-now.getDate();
   const look=(key,name,cap,spent)=>{if(!(cap>0)||spent<cap*.8)return;const full=spent>=cap,id=n=>`${month}-${key}-${cap}-${n}`;
    alerts.push({id:id(full?100:80),also:[id(80)],open:'activity',title:full?`${name} budget used up`:`${Math.floor(spent/cap*100)}% of your ${name.toLowerCase()} budget used`,
