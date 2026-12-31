@@ -59,8 +59,7 @@ for (const theme of ['dark', 'light']) {
   await shot('home');
   await tap('nav [data-go=savings]'); await shot('savings');
   await tap('nav [data-go=activity]'); await shot('monthly');
-  await tap('nav [data-go=freelance]'); await shot('work');
-  await tap('#f-seg [data-v=income]'); await shot('freelance');
+  await tap('nav [data-go=freelance]'); await shot('freelance');
   await tap('nav [data-go=home]'); await page.waitForTimeout(300);
   await tap('#b-exp');
   for (const key of '450') { await page.click(`[data-k="${key}"]`); await page.waitForTimeout(80); }

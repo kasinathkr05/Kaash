@@ -54,12 +54,10 @@
 - Kept fully apart from the bank balance
 
 **Freelance work**
-- Work to deliver, sorted by delivery day, with who gave it, the details and the price
-- Tick a job when it is delivered, and it waits for its payment
-- A filter for each client, and a reminder the day before delivery
-- What each month brought in, compared with the month before, and the year so far
-- Any type of work you type, offered again the next time, with a total for each type
-- Work that is not paid yet, marked as paid in one tap
+- One list of the work to give back, sorted by day, with who it is for
+- Tick a job when it is given, and tick it again when the money comes
+- A reminder the day before
+- What each month brought in, and the year so far
 - Kept apart from the bank balance, so nothing is counted twice
 
 **On the iPhone**
@@ -70,10 +68,10 @@
 
 ## Screenshots
 
-| Home | Savings | Monthly | Freelance work | Freelance income | Add an entry |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| ![Home, dark](docs/images/home-dark.png) | ![Savings, dark](docs/images/savings-dark.png) | ![Monthly, dark](docs/images/monthly-dark.png) | ![Work, dark](docs/images/work-dark.png) | ![Freelance, dark](docs/images/freelance-dark.png) | ![Add, dark](docs/images/add-dark.png) |
-| ![Home, light](docs/images/home-light.png) | ![Savings, light](docs/images/savings-light.png) | ![Monthly, light](docs/images/monthly-light.png) | ![Work, light](docs/images/work-light.png) | ![Freelance, light](docs/images/freelance-light.png) | ![Add, light](docs/images/add-light.png) |
+| Home | Savings | Monthly | Freelance | Add an entry |
+|:---:|:---:|:---:|:---:|:---:|
+| ![Home, dark](docs/images/home-dark.png) | ![Savings, dark](docs/images/savings-dark.png) | ![Monthly, dark](docs/images/monthly-dark.png) | ![Freelance, dark](docs/images/freelance-dark.png) | ![Add, dark](docs/images/add-dark.png) |
+| ![Home, light](docs/images/home-light.png) | ![Savings, light](docs/images/savings-light.png) | ![Monthly, light](docs/images/monthly-light.png) | ![Freelance, light](docs/images/freelance-light.png) | ![Add, light](docs/images/add-light.png) |
 
 ## How it works
 

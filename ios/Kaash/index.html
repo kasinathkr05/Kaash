@@ -108,36 +108,29 @@ main{flex:1;overflow-y:auto;overflow-x:clip;overscroll-behavior:none}
 #coins{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
 
 /* freelance */
-.fcmp{color:#cfe3d6;font-size:15px;margin-top:7px}.mon{display:flex;margin-right:-11px}
-.acts.one{grid-template-columns:1fr}.acts.one .act{justify-content:center;padding-right:26px}
-.mono{font-weight:700;font-size:18px}.grp h3{font-size:16px}
-#p-freelance h2{margin-top:26px}#p-freelance{touch-action:pan-y}#f-body{min-height:45vh}
-.fr .t b,.bill .t b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.hero .lead{margin-top:12px;min-height:44px}.hero .seg{max-width:264px;background:#0003}
-#f-seg::before,#f-seg[data-k=in]::before{background:#fff0b524}#f-seg button{color:#cfe3d6}#f-seg button[aria-pressed=true],#f-seg[data-k=in] button[aria-pressed=true]{color:#fff}
-#fseg{grid-template-columns:1fr 1fr 1fr}#fseg::before{width:calc(33.333% - 2.67px);background:#1d4a63}
-#fseg[data-k=due]::before{transform:translateX(100%);background:#4a3c14}#fseg[data-k=got]::before{transform:translateX(200%);background:#145038}
-#fseg button[aria-pressed=true]{color:#a9dcf7}#fseg[data-k=due] button[aria-pressed=true]{color:var(--gold)}#fseg[data-k=got] button[aria-pressed=true]{color:#8df0bb}
-.opt{color:var(--dim);font-size:15px;text-align:center;margin:-4px 0 12px}#t-more{margin-bottom:10px}
-.dt{position:relative;display:block;min-width:0}.dt.no input:not(:focus){color:transparent}.dt.no input:not(:focus)::-webkit-datetime-edit{opacity:0}
-.dt.no::after{content:"Deliver by";position:absolute;left:13px;top:0;line-height:48px;color:var(--dim);pointer-events:none}.dt.no:focus-within::after{content:""}
-.job{gap:4px;padding:6px 0}.job .main{flex:1;min-width:0;display:flex;align-items:center;gap:10px;text-align:left;min-height:50px}
-.job .a{text-align:right}.job .a small{display:block;font-size:14px;font-weight:450;color:var(--dim)}.job .when{font-size:15px;font-weight:600}
-.job .soon{color:var(--gold)}.job .late,.day.late{color:var(--out)}
-.tickb{width:44px;height:50px;flex:none;margin-left:-9px;display:grid;place-items:center;position:relative}
-.tickb i{width:27px;height:27px;border-radius:50%;border:2px solid #5d8774;display:grid;place-items:center;transition:background .16s,border-color .16s,transform .16s}
-.tickb .i{width:16px;height:16px;stroke-width:3;opacity:0;color:#06281b}.tickb:active i{transform:scale(.88)}
+#p-freelance .hero{padding-bottom:20px}#p-freelance .brand{font-size:26px;font-stretch:100%}
+.got{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:#cfe3d6;font-size:17px;margin-bottom:-8px}.got b{color:#fff;font-weight:650}.got .i{width:18px;height:18px}
+.jobs{padding:4px 18px 96px;position:relative}.jobs h2,#f-mon h2{font-size:16px;font-weight:550;color:var(--dim);margin:20px 2px 8px}
+.job{gap:6px;padding:7px 0}.job .main{flex:1;min-width:0;display:flex;align-items:center;gap:12px;text-align:left;min-height:52px}
+.job b,#f-mon b{font-size:18px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.job .t span{font-size:15px!important}.job .a{font-size:16px}
+.job .soon{color:var(--gold)}.job .late{color:var(--out)}
+.tickb{width:48px;height:52px;flex:none;margin-left:-9px;display:grid;place-items:center;position:relative}
+.tickb i{width:29px;height:29px;border-radius:50%;border:2px solid #5d8774;display:grid;place-items:center;transition:background .16s,border-color .16s,transform .16s}
+.tickb .i{width:17px;height:17px;stroke-width:3;opacity:0;color:#06281b}.tickb:active i{transform:scale(.88)}
 .tickb.on i{background:var(--in);border-color:var(--in);transform:scale(1.12)}.tickb.on .i{opacity:1}
-#f-who{margin-top:18px}#f-who button b{font-weight:550;opacity:.7;margin-left:3px}
-#t-types{margin:8px -18px 0}#t-types button{min-height:40px;padding:0 15px;background:#17372b;font-size:15px}
+.plus{position:absolute;right:18px;bottom:16px;width:62px;height:62px;border-radius:50%;background:#ffd257;color:#0b2117;display:grid;place-items:center;box-shadow:0 8px 22px #0007;transition:transform .12s}
+.plus[hidden]{display:none}.plus:active{transform:scale(.93)}.plus .i{width:29px;height:29px;stroke-width:2.6}.fab{position:relative;height:0;flex:none;z-index:2}
+#d-fr h2{margin:4px 0 0}#d-fr .fl{color:var(--dim);font-weight:500;margin:14px 0 7px}#d-fr .f{height:52px;font-size:18px}
+.when{display:flex;gap:6px}.when>*{flex:1 1 auto;min-height:46px;padding:0 9px;border-radius:15px;background:#17372b;font-size:15px;font-weight:600;display:grid;place-items:center;position:relative;white-space:nowrap}
+.when>[aria-pressed=true]{background:#ffd257;color:#0b2117}.when input{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px}
+.when input::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%}
 
 /* activity */
 .trio{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:10px 0 24px}.trio div{background:var(--card);border-radius:18px;padding:12px;box-shadow:inset 0 0 0 1px var(--edge)}
 .trio b{font-size:19px}.trio span{color:var(--dim);font-size:15px}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:14px -18px 0;padding:2px 18px}
 .chips button{flex:none;min-height:44px;padding:0 17px;border-radius:22px;background:var(--card);font-weight:550}
-.chips button[aria-pressed=true],#t-types button[aria-pressed=true]{background:#3b3416;color:var(--gold);box-shadow:inset 0 0 0 1.5px #ffd25766}
+.chips button[aria-pressed=true]{background:#3b3416;color:var(--gold);box-shadow:inset 0 0 0 1.5px #ffd25766}
 .find{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:16px;padding:0 14px;margin-top:16px}
 .find input{flex:1;background:none;border:0;height:48px;outline:0;font-size:16px}
 .find:focus-within{box-shadow:0 0 0 2px var(--gold)}
@@ -277,7 +270,7 @@ nav button[aria-current=page] .i{animation:hop .28s}
 @media(prefers-color-scheme:light){
 :root{color-scheme:light;--bg:#f4f5f7;--field:#0e5c42;--card:#fff;--line:#e8eaed;--ink:#14181b;--dim:#5f676e;--gold:#0b6243;--pale:#0b6243;--in:#0a7a4b;--out:#c93a2b;--tile:#fff;--edge:#0000;--deep:#f4f5f7;--green:#0d5a40;--sh:0 1px 2px #1118270a,0 6px 18px #1118270d}
 .hero,.chal{color:#fff;--gold:#ffd257;--pale:#fff}.lace{opacity:.16!important}
-.split span,.path,#c-pct,.fcmp{color:#d3e8dd}.split,.split div+div{border-color:#ffffff2b}
+.split span,.path,#c-pct{color:#d3e8dd}.split,.split div+div{border-color:#ffffff2b}
 .track{background:#ffffff2b}.next{box-shadow:0 1px 0 #e4e6ea}.next>:nth-child(3){color:var(--dim)}
 .act,.grp,.budget,.duo>*,.empty,.bill,.trio div,.find{box-shadow:var(--sh)}
 .act.out .i,.tx .c{background:#fdecea}.act.in .i,.tx.in .c{background:#e3f5ec}.tx.sv .c{background:#fff3cf;color:#8a6200}
@@ -287,7 +280,7 @@ nav button[aria-current=page] .i{animation:hop .28s}
 .tx,.facts p,.wk .catrow{border-color:#eef0f2}
 .rm{background:#e06a5b;color:#fff}.rm.far{background:#c93a2b}
 .box{background:#fff;color:#2b3237;box-shadow:inset 0 0 0 1px #e1e4e8,0 1px 2px #11182708}.box.on{background:linear-gradient(#ffe08a,#ffd04d);color:#3d2c00}
-.chips button{box-shadow:inset 0 0 0 1px #e4e6ea}.chips button[aria-pressed=true],#t-types button[aria-pressed=true]{background:var(--green);color:#fff;box-shadow:none}
+.chips button{box-shadow:inset 0 0 0 1px #e4e6ea}.chips button[aria-pressed=true]{background:var(--green);color:#fff;box-shadow:none}
 .meter{background:#eceef1}.meter i{background:#138a60}.catrow .meter{background:none}.meter.over i{background:var(--out)}
 .trend .col,.daily{border-color:#dcdfe3}.trend i,.daily i{background:#cfd8d4}.trend button[aria-pressed=true] i,.daily i.on,.catrow .meter i{background:#138a60}
 .quick button:active span,.keys button:active{background:#e3e6ea}
@@ -297,9 +290,7 @@ nav{background:#fff;border-color:#e8eaed}nav button[aria-current=page] .i{backgr
 dialog::backdrop{background:#0f141980}.sheet::before{background:#d5d9de}
 .seg,.f,.keys button{background:#f1f3f5}.seg::before,.seg[data-k=in]::before{background:#fff;box-shadow:0 1px 4px #11182724}
 .seg button[aria-pressed=true]{color:#b93224}.seg[data-k=in] button[aria-pressed=true]{color:#0a6b43}
-#fseg::before,#fseg[data-k=due]::before,#fseg[data-k=got]::before{background:#fff}#fseg button[aria-pressed=true]{color:#0b5f8a}#fseg[data-k=due] button[aria-pressed=true]{color:#7a5600}#fseg[data-k=got] button[aria-pressed=true]{color:#0a6b43}
-.hero .seg{background:#0003}#f-seg::before,#f-seg[data-k=in]::before{background:#fff3;box-shadow:none}#f-seg button{color:#d3e8dd}#f-seg button[aria-pressed=true],#f-seg[data-k=in] button[aria-pressed=true]{color:#fff}.tickb i{border-color:#9aa5ab}.tickb .i{color:#fff}.job .soon{color:#8a5a00}#t-types button:not([aria-pressed=true]){background:#f1f3f5;box-shadow:none}
-.amt.zero{color:#a4abb2}.f::placeholder,.find input::placeholder{color:#646c74}
+.amt.zero{color:#a4abb2}.got{color:#d3e8dd}.tickb i{border-color:#9aa5ab}.tickb .i{color:#fff}.job .soon{color:#8a5a00}.plus{background:var(--green);color:#fff;box-shadow:0 8px 20px #0d5a4055}.when>*{background:#f1f3f5}.when>[aria-pressed=true]{background:var(--green);color:#fff}.f::placeholder,.find input::placeholder{color:#646c74}
 .go:disabled{background:#e9ebee;color:#7d858c}.go.alt{background:#eef1f3;color:var(--ink)}.go.bad{background:#fdecea;color:#b32c1e}
 .sw{accent-color:#0d5a40}.tip{background:#eef6f2}.steps{color:#4a5258}
 #toast{background:#1c2426;color:#fff;--gold:#7fe0b0;box-shadow:0 12px 30px #1118273d}
@@ -416,25 +407,14 @@ dialog::backdrop{background:#0f141980}.sheet::before{background:#d5d9de}
     <section id="p-freelance" hidden>
       <div class="hero">
         <svg class="lace" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
-        <h1 class="sr">Freelance</h1>
-        <div class="row between"><div class="seg" id="f-seg"><button data-v="work">Work</button><button data-v="income">Income</button></div><button class="icon eye" id="f-eye"></button></div>
-        <div id="f-w"><div class="row between lead"><span style="font-size:17px">Work to deliver</span></div>
-          <p class="total" id="f-n">…</p>
-          <p class="fcmp" id="f-nx"></p>
-          <div class="split"><div><span>Worth</span><b id="f-worth">…</b></div><div><span>Not paid yet</span><b id="f-due2">…</b></div></div></div>
-        <div id="f-i" hidden><div class="row between lead"><span style="font-size:17px" id="f-name"></span>
-          <span class="mon"><button class="icon" id="f-prev" aria-label="Previous month"><svg class="i"><use href="#i-chevron-left"/></svg></button><button class="icon" id="f-next" aria-label="Next month"><svg class="i"><use href="#i-chevron-right"/></svg></button></span></div>
-        <p class="total" id="f-total">…</p>
-        <p class="fcmp" id="f-cmp"></p>
-        <div class="split"><div><span id="f-yl"></span><b id="f-year">…</b></div><div><span>Not paid yet</span><b id="f-due">…</b></div></div></div>
+        <div class="row between"><h1 class="brand">Freelance</h1><button class="icon eye" id="f-eye"></button></div>
+        <button class="got" id="b-got"><span id="f-got"></span><svg class="i"><use href="#i-chevron-right"/></svg></button>
       </div>
-      <div id="f-body">
-        <div class="acts one"><button class="act in" id="b-free"><svg class="i"><use href="#i-plus"/></svg><span id="f-add">Add work</span></button></div>
-        <div class="pad" id="f-list" style="padding-top:0"></div>
-      </div>
+      <div class="jobs" id="f-list"></div>
     </section>
   </main>
   <div id="toast" role="status" hidden></div>
+  <div class="fab"><button class="plus" id="b-free" aria-label="Add work" hidden><svg class="i"><use href="#i-plus"/></svg></button></div>
   <nav aria-label="Pages">
     <button data-go="home"><svg class="i"><use href="#i-house"/></svg>Home</button>
     <button data-go="savings"><svg class="i"><use href="#i-piggy-bank"/></svg>Savings</button>
@@ -444,16 +424,28 @@ dialog::backdrop{background:#0f141980}.sheet::before{background:#d5d9de}
 </div>
 
 <dialog id="d-tx" aria-label="Add or edit an entry"><div class="sheet">
-  <div class="row"><div class="seg" id="seg"><button data-t="out">Expense</button><button data-t="in">Income</button></div><div class="seg" id="fseg" hidden><button data-p="todo">To do</button><button data-p="due">Not paid</button><button data-p="got">Received</button></div>
+  <div class="row"><div class="seg" id="seg"><button data-t="out">Expense</button><button data-t="in">Income</button></div>
     <button class="icon" data-close aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
-  <div class="amt" id="amt" aria-live="polite"></div><p class="opt" id="t-opt" hidden>The price can wait. Add it when you know it.</p>
+  <div class="amt" id="amt" aria-live="polite"></div>
   <div class="cats" id="cats"></div>
-  <div id="t-work" hidden><input class="f" id="t-type" placeholder="Type of work, like Poster design" maxlength="40" autocomplete="off" aria-label="Type of work"><div class="chips" id="t-types"></div></div>
-  <div class="meta"><input class="f" id="t-note" placeholder="Add a note" maxlength="80" autocomplete="off" aria-label="Note"><span class="dt" id="t-dt"><input class="f" id="t-date" type="date" aria-label="Date"></span></div>
-  <input class="f" id="t-more" hidden placeholder="Details, like size, pages or links" maxlength="200" autocomplete="off" aria-label="Details">
+  <div class="meta"><input class="f" id="t-note" placeholder="Add a note" maxlength="80" autocomplete="off" aria-label="Note"><input class="f" id="t-date" type="date" aria-label="Date"></div>
   <div class="keys" id="keys"></div>
   <button class="go" id="t-save" style="position:sticky;bottom:0">Save</button>
   <button class="go bad" id="t-del">Delete this entry</button>
+</div></dialog>
+<dialog id="d-fr" aria-label="Work"><div class="sheet">
+  <div class="row between"><h2 id="w-title">New work</h2><button class="icon" data-close aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <label class="fl" for="w-type">What is the work?</label><input class="f" id="w-type" maxlength="60" autocomplete="off" list="w-types" placeholder="Poster design"><datalist id="w-types"></datalist>
+  <label class="fl" for="w-who">For whom?</label><input class="f" id="w-who" maxlength="60" autocomplete="off" list="w-whos" placeholder="Name"><datalist id="w-whos"></datalist>
+  <p class="fl" id="w-ask">When to give it?</p><div class="when" id="w-when"><button data-n="0">Today</button><button data-n="1">Tomorrow</button><button data-n="7">In a week</button><label id="w-pick"><span id="w-day">Pick a day</span><input type="date" id="w-date" aria-label="Pick a day"></label></div>
+  <div id="w-more" hidden><label class="fl" for="w-x">Details</label><input class="f" id="w-x" maxlength="200" autocomplete="off"></div>
+  <label class="fl" for="w-amt" id="w-price">Price, if you know it</label><input class="f" id="w-amt" inputmode="decimal" autocomplete="off" placeholder="₹">
+  <p class="note" id="w-msg" role="alert"></p><button class="go" id="w-save">Add</button><button class="go alt" id="w-back"></button><button class="go bad" id="w-del">Delete</button>
+</div></dialog>
+<dialog id="d-inc" aria-label="Freelance money received"><div class="sheet">
+  <div class="row between"><button class="icon" id="f-prev" aria-label="Previous month"><svg class="i"><use href="#i-chevron-left"/></svg></button><h2 id="f-name"></h2><button class="icon" id="f-next" aria-label="Next month"><svg class="i"><use href="#i-chevron-right"/></svg></button></div>
+  <p class="amt" id="f-total"></p><p class="dim" style="text-align:center" id="f-year"></p>
+  <div id="f-mon"></div><button class="go" id="b-money">Add money received</button><button class="go alt" data-close>Close</button>
 </div></dialog>
 <dialog id="d-ask" aria-label="Confirm"><div class="sheet" id="ask"></div></dialog>
 <dialog id="d-week" aria-label="Weekly summary"><div class="sheet">
@@ -488,7 +480,7 @@ dialog::backdrop{background:#0f141980}.sheet::before{background:#d5d9de}
   <div id="s-not" hidden><div class="set row between"><label for="n-week"><b>Weekly summary</b><span class="note" style="display:block;margin:0">Every Sunday at 8 PM</span></label><input type="checkbox" switch id="n-week" class="sw"></div>
   <div class="set row between"><label for="n-budget"><b>Budget alerts</b><span class="note" style="display:block;margin:0">When 80% of a budget is used, and when it is finished</span></label><input type="checkbox" switch id="n-budget" class="sw"></div>
   <div class="set row between"><label for="n-bills"><b>Bill reminders</b><span class="note" style="display:block;margin:0">At 10 AM on the day before a bill is due</span></label><input type="checkbox" switch id="n-bills" class="sw"></div>
-  <div class="set row between"><label for="n-work"><b>Freelance reminders</b><span class="note" style="display:block;margin:0">At 10 AM on the day before work is to be delivered</span></label><input type="checkbox" switch id="n-work" class="sw"></div></div>
+  <div class="set row between"><label for="n-work"><b>Freelance reminders</b><span class="note" style="display:block;margin:0">At 10 AM on the day before work is to be given</span></label><input type="checkbox" switch id="n-work" class="sw"></div></div>
   <div class="set" id="s-sms" hidden><b>Add UPI payments by themselves</b><p class="note">Works from your bank's SMS, for any UPI app. Set it up once in the Shortcuts app:</p>
     <ol class="steps"><li>Open Shortcuts, then Automation, then +, and choose Message.</li><li>In Message Contains, type Rs (or INR, as your bank writes it). Choose Run Immediately, then Next.</li><li>Choose New Blank Automation and add the action <b>Add bank SMS to Kaash</b>.</li><li>Tap Message in that action, pick Shortcut Input, then Done.</li></ol>
     <p class="note" id="s-smsg" role="status"></p></div>
@@ -773,7 +765,6 @@ const inMonth=k=>S.rows.filter(r=>r.d.startsWith(k));
 const totals=l=>({i:sum(l,r=>r.k==='in'?r.amt:0),o:sum(l,r=>r.k==='out'?r.amt:0)});
 function row(r){
  if(r.k==='sv')return`<button class="tx sv ${nw(r)}" data-${r.dep?'dep':'box'}="${esc(r.id)}"><span class="c">${ic('piggy-bank')}</span><span class="t"><b>${r.dep?(esc(r.n)||'Added amount'):'Box '+num(r.amt)}</b></span><span class="a">${m(r.amt)}</span></button>`;
- if(r.k==='fr')return`<button class="tx fr ${r.due?'':'in'} ${nw(r)}" data-tx="${esc(r.id)}">${mono(r.w)}<span class="t"><b>${esc(r.w)||'Freelance work'}</b>${r.n||r.due?`<span>${[esc(r.n),r.due?'Not paid yet':''].filter(Boolean).join(', ')}</span>`:''}</span><span class="a">${r.due||hidden?m(r.amt):'+'+rs(r.amt)}</span></button>`;
  const c=cat(r.c),shop=r.u&&r.n,other=c[1]==='Other',ask=r.u&&other&&!r.q;
  return`<button class="tx ${r.k==='in'?'in':''} ${nw(r)}" data-tx="${esc(r.id)}"><span class="c ${r.k==='out'?'hue':''}" style="${tint(r.c)}">${ic(c[2])}</span><span class="t"><b>${r.n&&(other||shop)?esc(r.n):c[1]}</b>${ask?'<span class="todo">Choose a category</span>':r.n&&!other?`<span>${shop?c[1]:esc(r.n)}</span>`:''}</span><span class="a">${hidden?m(0):(r.k==='in'?'+':'−')+rs(r.amt)}</span></button>`}
 function days(l,cut){let last='',h='';const t=ymd(new Date()),y=new Date();y.setDate(y.getDate()-1);const per={};l.forEach(r=>{if(r.k==='out')per[r.d]=(per[r.d]||0)+r.amt});
@@ -869,85 +860,58 @@ function activity(){
  $('m-list').innerHTML=f.length?days(f):`<div class="empty"><b>${q?'No match':'Nothing here'}</b><span class="dim">${q?'Try another word, or a different month.':'Entries for this month will show up here.'}</span></div>`;
 }
 /* ---------- freelance ----------
-   A book of its own: nothing here touches the bank balance. The type of work is whatever the person
-   types; spelling it with other capitals still counts as the same type. Unpaid work joins the
-   month in which the money comes. Work goes To do (st, by = the day to deliver), Not paid (due), Received. */
-const kind=w=>(w||'').trim().replace(/\s+/g,' ').toLowerCase();
-const mono=w=>{const k=kind(w);let h=7;for(const c of k)h=(h*31+c.codePointAt(0))%997;return`<span class="c hue mono" style="--h:${[155,45,230,325,95,262,12,200,300,65][h%10]}">${k?esc([...k][0].toUpperCase()):ic('laptop')}</span>`};
-const jobs=n=>`${n} ${n===1?'job':'jobs'}`;
-/* every type used so far, most used first, in its latest spelling */
-function kinds(l){const o={};for(const r of l){const k=kind(r.w);(o[k]||(o[k]={w:r.w||'',n:0,sum:0})).n++;o[k].sum=Math.round((o[k].sum+r.amt)*100)/100}return Object.values(o)}
-let fview='',who='';
-const view=()=>fview||(S.work.length||S.free.some(r=>r.due)||!S.free.length?'work':'income');
+   One list: work to give (st, by = the day), then work whose money has not come (due). A tick moves a
+   job on. Money received is a book of its own and never touches the bank balance. */
+const same=s=>(s||'').trim().replace(/\s+/g,' ').toLowerCase();
 const fname=r=>esc(r.w)||'Freelance work';
 const left=s=>Math.round((day(s)-day(ymd(new Date())))/864e5);
-const when=s=>{const n=left(s);return n<-1?`${-n} days late`:n<0?'1 day late':!n?'Today':n<2?'Tomorrow':fmt(day(s),n<7?{weekday:'short',day:'numeric',month:'short'}:{day:'numeric',month:'short',...(s.slice(0,4)!==ymd(new Date()).slice(0,4)&&n>300?{year:'numeric'}:{})})};
-function freelance(){const v=view(),w=v==='work';
- $('f-seg').dataset.k=w?'out':'in';$('f-seg').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
- $('f-w').hidden=!w;$('f-i').hidden=w;$('f-add').textContent=w?'Add work':'Add income';w?works():income()}
-function works(){
- const l=S.work,due=S.free.filter(r=>r.due),late=l.filter(r=>r.by&&left(r.by)<0).length,x=l[0],amt=r=>r.amt||0;
- $('f-n').textContent=l.length?jobs(l.length):'All done';roll($('f-worth'),sum(l,amt),m);roll($('f-due2'),sum(due,amt),m);
- $('f-nx').textContent=!l.length?'No work is waiting for you':late?`${late===1?'1 job is':late+' jobs are'} late`:x.by?`Next: ${x.w||x.n||'Freelance work'}, ${when(x.by).replace(/^To/,'to')}`:'No delivery dates yet';
- if(!l.length&&!due.length){$('f-list').innerHTML=`<div class="empty" style="margin-top:18px"><b>Keep every job in one place</b><span class="dim">Add the work people have given you, who it is for and when to deliver it. Tick it when you deliver, and see who still has to pay you.</span></div>`;return}
- const by={};for(const r of[...l,...due]){const k=kind(r.n);if(k)(by[k]||(by[k]={n:r.n,c:0})).c++}
- const names=Object.entries(by).sort((a,b)=>b[1].c-a[1].c);if(!by[who])who='';
- const mine=r=>!who||kind(r.n)===who,L=l.filter(mine),U=due.filter(mine);
- const G=[['Late',r=>r.by&&left(r.by)<0],['Next 7 days',r=>r.by&&left(r.by)>=0&&left(r.by)<7],['Later',r=>r.by&&left(r.by)>=7],['No date yet',r=>!r.by]];
- $('f-list').innerHTML=(names.length>1?`<div class="chips" id="f-who"><button data-who="" aria-pressed="${!who}">Everyone</button>`+names.map(([k,c])=>`<button data-who="${esc(k)}" aria-pressed="${k===who}">${esc(c.n)} <b>${c.c}</b></button>`).join('')+'</div>':'')
-  +(L.length?G.map(([t,f],i)=>{const g=L.filter(f);return g.length?`<div class="day ${i?'':'late'}">${t}</div><div class="grp">${g.map(job).join('')}</div>`:''}).join(''):'')
-  +(U.length?`<h2>Waiting for payment</h2>`+U.map(r=>`<div class="bill"><button class="tx" data-due="${esc(r.id)}">${mono(r.w)}<span class="t"><b>${fname(r)}</b><span>${m(r.amt)}${r.n?', '+esc(r.n):''}</span></span></button><button class="pay" data-got="${esc(r.id)}" aria-label="Mark as paid">Got paid</button></div>`).join(''):'');
- const c=$('f-who')?.querySelector('[aria-pressed=true]');if(c&&who)$('f-who').scrollLeft=c.offsetLeft-60;
-}
-function job(r){const n=r.by?left(r.by):null,sub=[esc(r.n),esc(r.x)].filter(Boolean).join(', ');
- return`<div class="tx job ${nw(r)}" data-tx="${esc(r.id)}"><button class="tickb" data-done="${esc(r.id)}" aria-label="Mark ${fname(r)} as delivered"><i>${ic('check')}</i></button><button class="main"><span class="t"><b>${fname(r)}</b>${sub?`<span>${sub}</span>`:''}</span><span class="a">${r.by?`<span class="when ${n<0?'late':n<2?'soon':''}">${when(r.by)}</span>`:''}${r.amt?`<small>${m(r.amt)}</small>`:''}</span></button></div>`}
-const putFr=(id,v)=>push({doc:id.split('-')[0],patch:{items:{[id]:v}}});
-/* delivered: the job now waits for its money. Without a price, ask for it first. */
-function deliver(id,b){const r=S.work.find(x=>x.id===id);if(!r||b.classList.contains('on'))return;
- if(!r.amt){openFr(r);D.p='due';swapDate();drawFr();return}
- b.classList.add('on');buzz('success');fview='work';
- setTimeout(()=>{mkNew(id);putFr(id,{st:null,due:1,d:ymd(new Date())});toast(`Delivered. ${hidden?'Payment':rs(r.amt)} to come`,()=>putFr(id,{st:'todo',due:null,d:r.d}))},still.matches?0:260)}
-function income(){
- const now=ymd(new Date()),cur=fmonth===now.slice(0,7),[y,mo]=fmonth.split('-').map(Number),got=S.free.filter(r=>!r.due),due=S.free.filter(r=>r.due);
- const of=k=>got.filter(r=>r.d.startsWith(k)),l=of(fmonth),amt=r=>r.amt,total=sum(l,amt),name=k=>fmt(day(k+'-01'),{month:'long',year:'numeric'});
- const pk=ymd(new Date(y,mo-2,1)).slice(0,7),pn=fmt(new Date(y,mo-2,1),{month:'long'}),prev=sum(of(pk).filter(r=>!cur||r.d.slice(8)<=now.slice(8)),amt),df=total-prev,by=cur?' by this date':'';
- $('f-name').textContent=name(fmonth);$('f-next').disabled=cur||fmonth>now;
- const t=head(total);roll($('f-total'),total,head);$('f-total').classList.toggle('long',t.length>10);
- $('f-cmp').textContent=!prev?(total?`from ${jobs(l.length)}`:cur?'Nothing received yet this month':'Nothing received this month'):!df?`Same as ${pn}${by}`:`${m(Math.abs(df))} ${df>0?'more':'less'} than ${pn}${by}`;
- $('f-yl').textContent=cur?`${y} so far`:`All of ${y}`;roll($('f-year'),sum(of(String(y)),amt),m);roll($('f-due'),sum(due,amt),m);
- if(!S.free.length){$('f-list').innerHTML=`<div class="empty" style="margin-top:18px"><b>Track your freelance income here</b><span class="dim">See what each month brought in, and which type of work pays the most. It stays separate from your bank balance on Home.</span></div>`;return}
- const types=kinds(l).sort((a,b)=>b.sum-a.sum),mons=[...new Set(got.map(r=>r.d.slice(0,7)))].sort().reverse();
- $('f-list').innerHTML=(types.length?`<h2 style="margin-bottom:10px">By type of work</h2><div class="grp">`+types.map(k=>`<div class="tx fr">${mono(k.w)}<span class="t"><b>${esc(k.w)||'Freelance work'}</b><span>${jobs(k.n)}${hidden?'':`, ${Math.round(k.sum/total*100)}%`}</span></span><span class="a">${m(k.sum)}</span></div>`).join('')+'</div>':'')
-  +`<h2>Received in ${fmt(new Date(y,mo-1,1),{month:'long'})}</h2>`+(l.length?days(l):`<div class="empty"><b>Nothing received</b><span class="dim">Money you receive in this month will show up here.</span></div>`)
-  +(mons.length>1||mons[0]&&mons[0]!==fmonth?`<h2 style="margin-bottom:10px">Month by month</h2><div class="grp">`+mons.slice(0,24).map(k=>{const a=of(k);return`<button class="tx fr" data-fm="${k}" ${k===fmonth?'aria-current="true"':''}><span class="t"><b>${name(k)}</b><span>${jobs(a.length)}</span></span><span class="a">${m(sum(a,amt))}</span></button>`}).join('')+'</div>':'');
-}
-function gotPaid(id){const r=S.free.find(x=>x.id===id);if(!r)return;const put=v=>putFr(id,v),now=new Date();fview=view();mkNew(id);fmonth=ymd(now).slice(0,7);
- put({due:null,d:ymd(now),at:now.getTime()});buzz('success');toast(`${rs(r.amt)} received`,()=>put({due:1,d:r.d,at:r.at}))}
-function openFr(t){D={k:'fr',id:t?.id||null,s:t?String(t.amt):'',at:t?.at,p:t?(t.st?'todo':t.due?'due':'got'):view()==='work'?'todo':'got',by:t?.by||'',d:t&&!t.st?t.d:''};if(t&&!t.amt)D.s='';
- $('t-type').value=t?.w||'';$('t-note').value=t?.n||'';$('t-more').value=t?.x||'';$('t-del').hidden=!t;sheetFor(true);
- picks('w');swapDate();drawFr();show($('d-tx'))}
-/* one row of chips under the type: types used before, or names while the client is being written */
-function picks(f){const l=kinds([...S.work,...S.free].map(r=>({w:r[f],amt:0}))).filter(k=>k.w).sort((a,b)=>b.n-a.n).slice(0,12);$('t-types').dataset.f=f;$('t-types').hidden=!l.length;$('t-types').innerHTML=l.map(k=>`<button data-w="${esc(k.w)}">${esc(k.w)}</button>`).join('');$('t-types').scrollLeft=0}
-/* the date is the delivery day for work to do, and the day of the money or the delivery otherwise */
-function swapDate(){const t=D.p==='todo';$('t-date').value=t?D.by:D.d||ymd(new Date());$('t-date').setAttribute('aria-label',t?'Deliver by':'Date');$('t-dt').classList.toggle('no',!$('t-date').value)}
-function sheetFor(fr){$('seg').hidden=$('cats').hidden=fr;$('fseg').hidden=$('t-work').hidden=!fr;$('t-note').placeholder=fr?'Client':'Add a note';if(!fr){$('t-opt').hidden=$('t-more').hidden=true;$('t-dt').classList.remove('no');$('t-date').setAttribute('aria-label','Date')}}
-function drawFr(){const todo=D.p==='todo';$('fseg').dataset.k=D.p;$('t-opt').hidden=!todo||+D.s>0;$('t-more').hidden=!todo&&!$('t-more').value;$('fseg').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===D.p));
- const k=kind($($('t-types').dataset.f==='n'?'t-note':'t-type').value);$('t-types').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',kind(b.dataset.w)===k));amount()}
-$('fseg').onclick=e=>{const p=e.target.dataset.p;if(p&&p!==D.p){D.p=p;swapDate();drawFr()}};
-$('t-type').oninput=()=>drawFr();
-$('t-type').onfocus=()=>{picks('w');drawFr()};$('t-note').onfocus=()=>{if(D.k==='fr'){picks('n');drawFr()}};
-$('t-types').onclick=e=>{const b=e.target.closest('[data-w]');if(b){$($('t-types').dataset.f==='n'?'t-note':'t-type').value=b.dataset.w;drawFr()}};
-const canFr=()=>+D.s>0||D.p==='todo'&&!!($('t-type').value.trim()||$('t-note').value.trim());
-function saveFr(){if(!canFr())return;const amt=Math.round(+D.s*100)/100||0,now=new Date(),today=ymd(now),was=D.id,id=was||newId('f'),p=D.p,all=[...S.work,...S.free];
- const neat=(e,f)=>{const v=$(e).value.trim().replace(/\s+/g,' ');return was?v:all.find(r=>kind(r[f])===kind(v))?.[f]??v};
- const w=neat('t-type','w'),n=neat('t-note','n'),x=$('t-more').value.trim(),d=p==='todo'?today:D.d||today,by=D.by;mkNew(id);who='';
- if(p==='got'){fview='income';if(d.slice(0,7)<=today.slice(0,7))fmonth=d.slice(0,7)}else fview='work';
- putFr(id,{k:'fr',amt,w,n,x:x||null,d,at:D.at||now.getTime(),by:by||null,st:p==='todo'?'todo':null,due:p==='due'?1:null});$('d-tx').close();if(!was)buzz('success');
- toast(was?'Work updated':p==='todo'?by?`Work added, to deliver ${left(by)<0?'by '+fmt(day(by),{day:'numeric',month:'short'}):left(by)<2?when(by).toLowerCase():'by '+fmt(day(by),{day:'numeric',month:'short'})}`:'Work added':p==='due'?`${rs(amt)} to be paid later`:`${rs(amt)} received`,was?null:()=>drop(id))}
+const when=s=>{const n=left(s);return n<-1?`${-n} days late`:n<0?'1 day late':!n?'Today':n<2?'Tomorrow':fmt(day(s),n<7?{weekday:'short',day:'numeric',month:'short'}:{day:'numeric',month:'short'})};
+const got=k=>S.free.filter(r=>!r.due&&r.d.startsWith(k)),putFr=(id,v)=>push({doc:id.split('-')[0],patch:{items:{[id]:v}}});
+function freelance(){const n=new Date(),t=sum(got(ymd(n).slice(0,7)),r=>r.amt),due=S.free.filter(r=>r.due);
+ $('f-got').innerHTML=`${fmt(n,{month:'long'})} <b>${m(t)}</b> received`;
+ $('f-list').innerHTML=(S.work.length?'<h2>To do</h2><div class="grp">'+S.work.map(job).join('')+'</div>':'')+(due.length?'<h2>Waiting for money</h2><div class="grp">'+due.map(job).join('')+'</div>':'')
+  ||'<div class="empty" style="margin-top:18px"><b>No work now</b><span class="dim">Tap + when someone gives you work. Tick it when you have given it back, and tick it again when the money comes.</span></div>';
+ if($('d-inc').open)income()}
+function job(r){const n=r.st&&r.by?left(r.by):null,side=r.st?(r.by?when(r.by):''):m(r.amt);
+ return`<div class="tx job ${nw(r)}" data-tx="${esc(r.id)}"><button class="tickb" data-done="${esc(r.id)}" aria-label="${r.st?'Work given':'Money received'}: ${fname(r)}"><i>${ic('check')}</i></button><button class="main"><span class="t"><b>${fname(r)}</b>${r.n?`<span>${esc(r.n)}</span>`:''}</span><span class="a ${n===null?'':n<0?'late':n<2?'soon':''}">${side}</span></button></div>`}
+function done(id,b){const r=find(id);if(!r||b.classList.contains('on'))return;const now=new Date(),was={st:r.st||null,due:r.due||null,d:r.d,at:r.at};
+ if(r.st&&!r.amt)return openFr(r,'due');
+ b.classList.add('on');buzz('success');
+ setTimeout(()=>{mkNew(id);putFr(id,r.st?{st:null,due:1,d:ymd(now)}:{due:null,d:ymd(now),at:now.getTime()});toast(r.st?'Work given. Now waiting for the money':`${hidden?'Money':rs(r.amt)} received`,()=>putFr(id,was))},still.matches?0:260)}
+function income(){const now=ymd(new Date()).slice(0,7),[y]=fmonth.split('-'),l=got(fmonth),t=head(sum(l,r=>r.amt));
+ $('f-name').textContent=fmt(day(fmonth+'-01'),{month:'long',year:'numeric'});$('f-next').disabled=fmonth>=now;$('f-total').textContent=t;$('f-total').classList.toggle('long',t.length>10);$('f-year').textContent=`${m(sum(got(y),r=>r.amt))} in ${y}`;
+ $('f-mon').innerHTML=l.length?'<div class="grp" style="margin-top:16px;background:none;box-shadow:none;padding:0">'+l.map(r=>`<button class="tx" data-inc="${esc(r.id)}"><span class="t"><b>${fname(r)}</b><span>${[esc(r.n),fmt(day(r.d),{day:'numeric',month:'short'})].filter(Boolean).join(', ')}</span></span><span class="a">${m(r.amt)}</span></button>`).join('')+'</div>':'<p class="dim" style="text-align:center;padding:22px 0 12px">Nothing received in this month.</p>'}
+/* the sheet: p is todo, due or got */
+let F=null;
+function openFr(t,p){const today=ymd(new Date());F={id:t?.id,at:t?.at,by:t?.by||'',d:t&&!t.st?t.d:today,p:p||(t?.st?'todo':t?.due?'due':'got'),from:t?.st?'todo':t?.due?'due':'got'};const q=F.p,ask=t?.st&&q==='due';
+ $('w-title').textContent=ask?'What is the price?':t?'Edit work':q==='got'?'Money received':'New work';$('w-type').value=t?.w||'';$('w-who').value=t?.n||'';$('w-x').value=t?.x||'';$('w-more').hidden=!t?.x;$('w-amt').value=t?.amt||'';
+ $('w-ask').textContent=q==='todo'?'When to give it?':q==='due'?'Given on':'Received on';$('w-price').textContent=q==='todo'?'Price, if you know it':q==='due'?'Price':'Amount';$('w-msg').textContent='';
+ $('w-save').textContent=t&&!ask?'Save':ask?'Work given':'Add';$('w-del').hidden=!t||ask;$('w-back').hidden=!t||ask||q==='todo';$('w-back').textContent=q==='due'?'Not given yet':'Money has not come';
+ const names=f=>[...new Map([...S.work,...S.free].filter(r=>r[f]).map(r=>[same(r[f]),r[f]])).values()].slice(0,30).map(v=>`<option value="${esc(v)}">`).join('');$('w-types').innerHTML=names('w');$('w-whos').innerHTML=names('n');
+ days_();show($('d-fr'))}
+function days_(){const td=F.p==='todo',v=td?F.by:F.d,n=v?left(v):null;let hit=false;$('w-when').querySelectorAll('button').forEach(b=>{const k=+b.dataset.n;b.hidden=td?false:k>0;const on=n===k&&!b.hidden;hit=hit||on;b.setAttribute('aria-pressed',on)});
+ $('w-date').value=v;$('w-pick').setAttribute('aria-pressed',!!v&&!hit);$('w-day').textContent=v&&!hit?fmt(day(v),{day:'numeric',month:'short'}):'Pick a day'}
+const setDay=v=>{if(F.p==='todo')F.by=v;else F.d=v||ymd(new Date());days_()};
+$('w-when').onclick=e=>{const b=e.target.closest('[data-n]');if(!b)return;const d=new Date();d.setDate(d.getDate()+ +b.dataset.n);setDay(F.p==='todo'&&b.getAttribute('aria-pressed')==='true'?'':ymd(d))};
+$('w-date').onchange=()=>setDay($('w-date').value);
+$('w-save').onclick=()=>{const amt=Math.round(+$('w-amt').value.replace(/[₹,\s]/g,'')*100)/100,p=F.p,all=[...S.work,...S.free],was=F.id,id=was||newId('f'),now=new Date();
+ const neat=(e,f)=>{const v=$(e).value.trim().replace(/\s+/g,' ');return was?v:all.find(r=>same(r[f])===same(v))?.[f]??v},w=neat('w-type','w'),n=neat('w-who','n');
+ const bad=!(amt>=0)||amt>999999999?'Enter the price using only numbers.':p==='todo'?w||n?'':'Write the work or the name.':amt>0?'':p==='due'?'Enter the price.':'Enter the amount.';
+ if(bad){$('w-msg').textContent=bad;buzz('heavy');return}
+ mkNew(id);if(p==='got'&&F.d.slice(0,7)<=ymd(now).slice(0,7))fmonth=F.d.slice(0,7);
+ putFr(id,{k:'fr',amt,w,n,x:$('w-x').value.trim()||null,d:p==='todo'?ymd(now):F.d,at:F.at||now.getTime(),by:F.by||null,st:p==='todo'?'todo':null,due:p==='due'?1:null});$('d-fr').close();buzz('success');
+ toast(F.from==='todo'&&p==='due'?'Work given. Now waiting for the money':was?'Saved':p==='todo'?'Work added':`${rs(amt)} received`,was?null:()=>drop(id))};
+$('w-back').onclick=()=>{const r=find(F.id);$('d-fr').close();$('d-inc').close();if(!r)return;mkNew(r.id);putFr(r.id,r.due?{st:'todo',due:null}:{due:1});toast(r.due?'Back in To do':'Waiting for money',()=>putFr(r.id,{st:null,due:r.due||null}))};
+$('w-del').onclick=()=>{$('d-fr').close();delTx(F.id)};
+$('b-free').onclick=()=>openFr(null,'todo');$('b-money').onclick=()=>openFr(null,'got');
+$('b-got').onclick=()=>{fmonth=ymd(new Date()).slice(0,7);income();show($('d-inc'))};
+const shiftF=n=>{const[y,o]=fmonth.split('-').map(Number);fmonth=ymd(new Date(y,o-1+n,1)).slice(0,7);income()};
+$('f-prev').onclick=()=>shiftF(-1);$('f-next').onclick=()=>shiftF(1);
+$('f-mon').onclick=e=>{const b=e.target.closest('[data-inc]');if(b)openFr(find(b.dataset.inc))};
 
 function go(t,hash=true){if(hash&&t===tab){$('view').scrollTo({top:0,behavior:still.matches?'auto':'smooth'});if(shown||ready)paint(tab);return}
  tab=PAGES.includes(t)?t:'home';document.documentElement.dataset.tab=tab;
- for(const p of PAGES)$('p-'+p).hidden=p!==tab;
+ for(const p of PAGES)$('p-'+p).hidden=p!==tab;$('b-free').hidden=tab!=='freelance';
  if(shown||ready)paint(tab);
  document.querySelectorAll('nav button').forEach(b=>b.dataset.go===tab?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
  $('view').scrollTop=0;$('app').classList.remove('down','past');bar();enter('p-'+tab);if(hash&&!window.webkit?.messageHandlers?.store)try{location.hash=tab}catch{}}
@@ -1023,18 +987,18 @@ function burst(x,y,n){
 
 /* ---------- entry sheet ---------- */
 let D=null;
-function openTx(k,t,c){sheetFor(false);D=t?{id:t.id,k:t.k,s:String(t.amt),c:t.c,at:t.at}:{id:null,k,s:'',c:c||CATS[k][0][0]};D.set=!!(t||c);
+function openTx(k,t,c){D=t?{id:t.id,k:t.k,s:String(t.amt),c:t.c,at:t.at}:{id:null,k,s:'',c:c||CATS[k][0][0]};D.set=!!(t||c);
  $('t-note').value=t?.n||'';$('t-date').value=t?.d||ymd(new Date());D.touched=!!t;$('t-del').hidden=!t;$('cats').scrollLeft=0;draw();show($('d-tx'));seeCat()}
 const seeCat=()=>{const b=$('cats').querySelector('[aria-pressed=true]'),x=$('cats');if(b&&(b.offsetLeft<x.scrollLeft||b.offsetLeft+b.offsetWidth>x.scrollLeft+x.clientWidth))x.scrollLeft=b.offsetLeft-x.clientWidth/2+b.offsetWidth/2};
 /* what this name was filed under before; otherwise the rules' guess */
 const known=(k,n)=>{const key=learnKey(k,n);if(key===k+':')return'';const c=S.learn[key]||S.rows.find(t=>t.k===k&&t.n&&learnKey(k,t.n)===key)?.c;return CATS[k].some(x=>x[0]===c)?c:''};
-$('t-note').oninput=()=>{if(D.k==='fr')return drawFr();if(D.set)return;const n=$('t-note').value,c=known(D.k,n)||guessCat(D.k,n)||CATS[D.k][0][0];if(c!==D.c){D.c=c;draw();seeCat();buzz('select')}};
+$('t-note').oninput=()=>{if(D.set)return;const n=$('t-note').value,c=known(D.k,n)||guessCat(D.k,n)||CATS[D.k][0][0];if(c!==D.c){D.c=c;draw();seeCat();buzz('select')}};
 function draw(){
  $('seg').dataset.k=D.k;$('seg').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===D.k));
  const x=$('cats').scrollLeft;$('cats').innerHTML=CATS[D.k].map(c=>`<button data-c="${c[0]}" aria-pressed="${D.c===c[0]}" style="${D.k==='out'?tint(c[0]):'--h:155'}">${ic(c[2])}${c[1]}</button>`).join('');$('cats').scrollLeft=x;amount()}
 function amount(){const[i,d]=D.s.split('.'),t='₹'+Number(i||0).toLocaleString('en-IN')+(d===undefined?'':'.'+d);
  $('amt').textContent=t;$('amt').classList.toggle('zero',!+D.s);$('amt').classList.toggle('long',t.length>10);
- $('t-opt').hidden=D.k!=='fr'||D.p!=='todo'||+D.s>0;$('t-save').disabled=D.k==='fr'?!canFr():!(+D.s>0);$('t-save').textContent=D.k==='fr'?(D.id?'Update work':D.p==='todo'?'Add work':D.p==='due'?'Add unpaid work':'Add income'):(D.id?'Update ':'Add ')+(D.k==='in'?'income':'expense')}
+ $('t-save').disabled=!(+D.s>0);$('t-save').textContent=(D.id?'Update ':'Add ')+(D.k==='in'?'income':'expense')}
 function key(k){if(k==='del')D.s=D.s.slice(0,-1);
  else if(k==='.'){if(!D.s.includes('.'))D.s=(D.s||'0')+'.'}
  else{const[i,d]=D.s.split('.');if(d===undefined?i.length>=9:d.length>=2)return;D.s=D.s==='0'?k:D.s+k}amount()}
@@ -1043,8 +1007,8 @@ $('keys').onclick=e=>{const b=e.target.closest('[data-k]');if(b)key(b.dataset.k)
 $('d-tx').addEventListener('keydown',e=>{if(e.target.matches('input')||e.metaKey||e.ctrlKey)return;if(/^[0-9.]$/.test(e.key))key(e.key);else if(e.key==='Backspace')key('del')});
 $('seg').onclick=e=>{const t=e.target.dataset.t;if(t&&t!==D.k){D.k=t;D.set=false;D.c=known(t,$('t-note').value)||guessCat(t,$('t-note').value)||CATS[t][0][0];$('cats').scrollLeft=0;draw()}};
 $('cats').onclick=e=>{const b=e.target.closest('[data-c]');if(b){D.c=b.dataset.c;D.set=true;draw()}};
-$('t-date').onchange=()=>{D.touched=true;if(D.k==='fr'){D[D.p==='todo'?'by':'d']=$('t-date').value;$('t-dt').classList.toggle('no',!$('t-date').value)}};
-$('t-save').onclick=()=>{if(D.k==='fr')return saveFr();
+$('t-date').onchange=()=>D.touched=true;
+$('t-save').onclick=()=>{
  const amt=Math.round(+D.s*100)/100;if(!(amt>0))return;const now=new Date();
  const id=D.id||newId();
  const d=(D.touched&&$('t-date').value)||ymd(now);
@@ -1107,8 +1071,8 @@ $('b-week').onclick=()=>openWeek();$('w-prev').onclick=()=>{W=plusDays(W,-7);dra
   if(id){const gone=!drop_&&(x<-110||x<-30&&sp<-.5);e.style.transition=`transform ${gone?140:220}ms ${easeOut}`;e.style.transform=gone?'translateX(-105%)':'';
    setTimeout(()=>{rm.remove();e.removeAttribute('style');if(gone)delTx(id)},gone?140:220);if(gone)buzz('heavy')}
   else{e.style.transition=`transform 200ms ${easeOut}`;e.style.transform='';const n=drop_?0:x<-60||x<-24&&sp<-.5?1:x>60||x>24&&sp>.5?-1:0;
-   if(n&&!(n>0&&(tab==='freelance'?fmonth:month)>=ymd(new Date()).slice(0,7))){e.removeAttribute('style');buzz('medium');tab==='freelance'?shiftF(n):shift(n)}else setTimeout(()=>{if(!g)e.removeAttribute('style')},200)}};
- v.addEventListener('touchstart',t=>{if(t.touches.length>1)return end(true);const f=t.touches[0],row=f.target.closest('[data-tx]'),pg=tab==='freelance'?view()==='income'&&$('f-body'):tab==='activity'&&!f.target.closest('input,#m-daily,.chips')&&$('p-activity');
+   if(n&&!(n>0&&month>=ymd(new Date()).slice(0,7))){e.removeAttribute('style');buzz('medium');shift(n)}else setTimeout(()=>{if(!g)e.removeAttribute('style')},200)}};
+ v.addEventListener('touchstart',t=>{if(t.touches.length>1)return end(true);const f=t.touches[0],row=f.target.closest('[data-tx]'),pg=tab==='activity'&&!f.target.closest('input,#m-daily,.chips')&&$('p-activity');
   if(row||pg)g={e:row||pg,id:row?.dataset.tx,x0:f.clientX,y0:f.clientY,x:0,sp:0,px:f.clientX,pt:t.timeStamp}},{passive:true});
  v.addEventListener('touchmove',t=>{if(!g)return;const f=t.touches[0],dx=f.clientX-g.x0,dy=f.clientY-g.y0;
   if(!g.on){if(Math.abs(dy)>8&&Math.abs(dy)>=Math.abs(dx)||g.id&&dx>8){g=null;return}if(Math.abs(dx)<10||Math.abs(dx)<Math.abs(dy)*1.3)return;
@@ -1139,7 +1103,7 @@ if(nat){ /* fixed controls answer on touch; anything in a scrolling page answers
  addEventListener('touchend',e=>{for(const t of e.changedTouches){const h=held[t.identifier];delete held[t.identifier];
   if(h&&h.b.isConnected&&!h.b.disabled&&Math.hypot(t.clientX-h.x,t.clientY-h.y)<24){if(e.cancelable)e.preventDefault();h.b.click()}}},{passive:false});
  addEventListener('touchcancel',e=>{for(const t of e.changedTouches)delete held[t.identifier]});
- addEventListener('click',e=>{const b=e.target.closest?.('button,select,input');if(!b||b.disabled||b.matches(FIX)||b.matches('.box:not(.on),.pay,.tickb'))return;buzz(b.matches('.act,.go')?'heavy':'medium')},true)}
+ addEventListener('click',e=>{const b=e.target.closest?.('button,select,input');if(!b||b.disabled||b.matches(FIX)||b.matches('.box:not(.on),.pay,.tickb,#w-save'))return;buzz(b.matches('.act,.go')?'heavy':'medium')},true)}
 else if(sw){const cover=()=>document.querySelectorAll(HAP).forEach(b=>{if(b.lastElementChild?.className==='hap')return;const i=document.createElement('input');i.type='checkbox';i.setAttribute('switch','');i.className='hap';i.tabIndex=-1;i.setAttribute('aria-hidden','true');b.append(i)});
  const seen=new MutationObserver(cover);seen.observe(document.body,{childList:true,subtree:true});cover();
  let lt=null,la=0;addEventListener('click',e=>{if(e.target.className!=='hap')return;if(e.target===lt&&e.timeStamp-la<60)e.stopImmediatePropagation();lt=e.target;la=e.timeStamp},true)}
@@ -1154,7 +1118,7 @@ $('s-save').onclick=()=>{const v=Math.round(+$('s-start').value.replace(/[₹,\s
  push({doc:'main',patch:{start:v}});$('d-set').close();toast('Starting savings updated')};
 $('s-wipe').onclick=()=>{$('d-set').close();ask('Erase everything?','This removes every entry, every ticked box and both starting amounts. You can undo it only for the next 5 seconds.',[['Keep my data'],['Yes, erase it all',()=>{const all=JSON.parse(JSON.stringify(S.docs));out=[];push(...Object.keys({...base,...S.docs}).map(doc=>({doc,del:1})));toast('Everything erased',()=>push(...Object.entries(all).map(([doc,patch])=>({doc,patch}))))},'bad']])};
 $('s-csv').onclick=async()=>{const q=s=>{s=String(s);if(/^[=+\-@]/.test(s))s="'"+s;return'"'+s.replace(/"/g,'""')+'"'};
- const csv='\ufeffDate,Type,Category,Note,Amount\n'+[...S.rows,...S.sav,...S.free,...S.work].map(r=>[r.d,r.k==='sv'?'Savings':r.k==='fr'?'Freelance'+(r.st?', to do':r.due?', not paid yet':''):r.k==='in'?'Income':'Expense',q(r.k==='sv'?(r.dep?'Added amount':'Box'):r.k==='fr'?r.w||'Freelance work':cat(r.c)[1]),q([r.n,r.k==='fr'&&r.x,r.st&&r.by&&'deliver by '+r.by].filter(Boolean).join(', ')),r.amt].map((x,i)=>i===1?q(x):x).join(',')).join('\n');
+ const csv='\ufeffDate,Type,Category,Note,Amount\n'+[...S.rows,...S.sav,...S.free,...S.work].map(r=>[r.d,r.k==='sv'?'Savings':r.k==='fr'?'Freelance'+(r.st?', to do':r.due?', not paid yet':''):r.k==='in'?'Income':'Expense',q(r.k==='sv'?(r.dep?'Added amount':'Box'):r.k==='fr'?r.w||'Freelance work':cat(r.c)[1]),q([r.n,r.k==='fr'&&r.x,r.st&&r.by&&'give by '+r.by].filter(Boolean).join(', ')),r.amt].map((x,i)=>i===1?q(x):x).join(',')).join('\n');
  try{await dl.save({filename:'kaash-'+ymd(new Date())+'.csv',data:csv})}catch{toast('The file was not saved')}};
 /* full backup: every stored document, exactly as it is */
 const okDocs=d=>isO(d)&&Object.keys(d).length>0&&Object.keys(d).every(k=>/^(main|[mf]\d{6})$/.test(k)&&isO(d[k]));
@@ -1185,7 +1149,7 @@ window.kaashTake=async()=>{if(!box||!ready)return;if(taking){again=true;return}t
   if(items.length&&!out.length)await box.done(items.map(i=>i.key));if(open)openFrom(open)}catch{}
  taking=false;if(again){again=false;kaashTake()}};
 /* the page a tapped notification is about */
-function openFrom(o){document.querySelectorAll('dialog[open]').forEach(d=>d.close());const[p,mon]=o.split(':');if(p==='week')openWeek(mon);else{if(p==='freelance')fview='work';open_(p==='activity'||p==='freelance'?p:'home')}}
+function openFrom(o){document.querySelectorAll('dialog[open]').forEach(d=>d.close());const[p,mon]=o.split(':');if(p==='week')openWeek(mon);else open_(p==='activity'||p==='freelance'?p:'home')}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)kaashTake()});
 $('s-sms').hidden=$('s-not').hidden=!box;
 for(const k of['week','budget','bills','work'])$('n-'+k).onchange=e=>push({doc:'main',patch:{mute:{[k]:e.target.checked?null:1}}});
@@ -1198,15 +1162,12 @@ $('h-budget').onclick=()=>S.budget?go('activity'):$('m-budget').onclick();$('b-a
 function open_(t){if(t==='activity'&&($('q').value||filter!=='all')){$('q').value='';filter='all';stale.add('activity')}go(t)}
 document.querySelector('nav').onclick=e=>{const b=e.target.closest('[data-go]');if(b)open_(b.dataset.go)};
 $('view').addEventListener('click',e=>{
- const hq=e.target.closest('[data-quick]'),hb=e.target.closest('[data-bill]'),hp=e.target.closest('[data-pay]'),fg=e.target.closest('[data-got]'),fm=e.target.closest('[data-fm]'),fd=e.target.closest('[data-due]');const fo=e.target.closest('[data-done]'),fw=e.target.closest('[data-who]');if(fo)return deliver(fo.dataset.done,fo);if(fw){who=fw.dataset.who;freelance();return}if(fd)return openFr(find(fd.dataset.due));if(fg)return gotPaid(fg.dataset.got);if(fm){fmonth=fm.dataset.fm;freelance();$('view').scrollTo({top:0,behavior:still.matches?'auto':'smooth'});return}if(hq)return openTx('out',null,hq.dataset.quick);if(hp)return payBill(hp.dataset.pay);if(hb)return openBill(hb.dataset.bill);
+ const hq=e.target.closest('[data-quick]'),hb=e.target.closest('[data-bill]'),hp=e.target.closest('[data-pay]'),fo=e.target.closest('[data-done]');if(fo)return done(fo.dataset.done,fo);if(hq)return openTx('out',null,hq.dataset.quick);if(hp)return payBill(hp.dataset.pay);if(hb)return openBill(hb.dataset.bill);
  const dp=e.target.closest('[data-dep]');if(dp)return tapDep(dp.dataset.dep);
  const b=e.target.closest('[data-box]'),t=e.target.closest('[data-tx]');
  if(b)tapBox(b.dataset.box);else if(t){const x=find(t.dataset.tx);if(x)x.k==='fr'?openFr(x):openTx(x.k,x)}});
 $('view').addEventListener('scroll',()=>{const y=$('view').scrollTop;$('app').classList.toggle('down',y>4);$('app').classList.toggle('past',y>$('p-'+tab).firstElementChild.offsetHeight-48);bar()},{passive:true});
 const shift=n=>{const[y,o]=month.split('-').map(Number);month=ymd(new Date(y,o-1+n,1)).slice(0,7);pick=0;activity();enter('p-activity')};
-const shiftF=n=>{const[y,o]=fmonth.split('-').map(Number);fmonth=ymd(new Date(y,o-1+n,1)).slice(0,7);freelance();enter('f-list')};
-$('f-seg').onclick=e=>{const v=e.target.dataset.v;if(v&&v!==view()){fview=v;freelance();enter(v==='work'?'f-w':'f-i');enter('f-list')}};
-$('f-prev').onclick=()=>shiftF(-1);$('f-next').onclick=()=>shiftF(1);$('b-free').onclick=()=>openFr();
 $('m-prev').onclick=()=>shift(-1);$('m-next').onclick=()=>shift(1);
 $('q').oninput=()=>activity();$('chips').onclick=e=>{const f=e.target.dataset.f;if(f){filter=f;activity()}};
 addEventListener('focusout',()=>setTimeout(()=>{if(!document.activeElement?.matches('input,select'))scrollTo(0,0)},60));
@@ -1218,7 +1179,7 @@ let today=ymd(new Date());document.addEventListener('visibilitychange',()=>{if(!
 
 /* a new version of the page reopens where the person was */
 const hot=window.kaashHost?.hot;
-hot?.snapshot?.(()=>({tab,month,filter,D:$('d-tx').open&&D.k!=='fr'?{...D,n:$('t-note').value,d:$('t-date').value}:null}));
+hot?.snapshot?.(()=>({tab,month,filter,D:$('d-tx').open?{...D,n:$('t-note').value,d:$('t-date').value}:null}));
 const boot=d=>{if(d?.month)month=d.month;if(d?.filter)filter=d.filter;derive();go(d?.tab||location.hash.slice(1),false);
  if(d?.D){const t=d.D;openTx(t.k);D={...D,id:t.id,s:t.s,c:t.c,at:t.at,touched:t.touched};$('t-note').value=t.n;$('t-date').value=t.d;$('t-del').hidden=!t.id;draw()}connect()};
 hot?.ready?hot.ready(boot):boot(hot?.data);
